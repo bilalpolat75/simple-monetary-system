@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class atm {
     public static void main(String[] args){
         int secim = 0;
-        double toplambakiye = 100000000 ;
+        double toplambakiye = 1000 ;
         double cekilecektutar = 0;
         double yatirilicak_tutar = 0;
         System.out.println("hangi islemi yapicaksiniz: ");
